@@ -36,7 +36,7 @@ En base a todo lo expuesto, debe:
 **PARTE 1: CREACION DE LAS FUNCIONES**
 
 ```scala
-// Funcion Simpson
+// Funcion integral(por metodo Simpson)
 def integral(f: Double => Double, a: Double, b: Double): Double = {
   (b - a) * ((f(a) + 4 * f((a + b) / 2) + f(b)) / 6)
 }
