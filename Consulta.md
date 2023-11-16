@@ -11,13 +11,12 @@ Uno de los métodos de integración numérica se denomina como Simpson 1/3.En an
 
 <p>$$ \int_{a}^{b} f(x) \, dx \approx \frac{b - a}{6} \left[f(a) + 4f(\bar{x}) + f(b)\right] $$</p>
 
-En ella:
 
-**-f(x) es llamado el integrando**
+**1. f(x) es llamado el integrando**
 
-**-a = es el límite inferior de integración**
+**2. a = es el límite inferior de integración**
 
-**-b = es el límite superior de integración**
+**3. b = es el límite superior de integración**
 
 En donde **<p>x = (a + b)/2</p>**
 
@@ -25,9 +24,9 @@ Un claro ejemplo seria:
 
 **∫<sub>3</sub> <sup>5</sup> (-x<sup>2</sup> + 8x - 12)dx ≈ 7.33</p>**
 
-En base a todo lo expuesto, debe:
+Sabiendo todo esto, el trabajo a desarrollar seria el siguiente:
 
--Crear una función con nombre (integral) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
+Crear una función con nombre (integral) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
 
 1. El tipo de dato que devolverá la función integración
 
