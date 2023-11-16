@@ -27,7 +27,7 @@ Un claro ejemplo seria:
 
 En base a todo lo expuesto, debe:
 
--Crear una función con nombre (integración) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
+-Crear una función con nombre (integral) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:
 
 1. El tipo de dato que devolverá la función integración
 
